@@ -1,4 +1,5 @@
 # 🤖 CryptoBuddy Chatbot
+live on :  https://crypto-buddy-eta.vercel.app/
 
 A simple AI-like chatbot that fetches **real-time crypto data** from [CoinGecko API](https://www.coingecko.com/en/api) using Flask.  
 Deployed on **Vercel**.
